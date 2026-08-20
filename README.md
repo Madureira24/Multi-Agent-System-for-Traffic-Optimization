@@ -273,6 +273,4 @@ The system was designed to connect with agents built by other teams in the cours
  
 ## 🎓 Academic Context
  
-Built for a **Multi-Agent Systems (MAS)** university course, with a focus on distributed coordination, resource-based negotiation, deadlock/livelock prevention, and asynchronous communication between autonomous agents.
- 
-**Author:** `<your name>` — feel free to fill this in with your name, institution, and a LinkedIn/portfolio link.
+**Authors:** Adamugy Júnio, Fátima Alves, Joana Bungo, Mbionwu Daniel, Rui Pedro Madureira
